@@ -77,3 +77,7 @@ I'm a passionate web developer focused on creating beautiful, functional web exp
 ---
 
 **Keywords**: web developer, web development, front-end development, responsive design, e-commerce landing page, HTML CSS JavaScript, mobile-first design, web developer portfolio, front-end developer project, responsive web design
+
+## Project status
+
+Archived educational or early-career work, preserved for reference.
